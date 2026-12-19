@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="BodegaJerico Admin">
+  <rect width="512" height="512" rx="108" fill="#0f172a" />
+  <rect x="64" y="64" width="384" height="384" rx="76" fill="none" stroke="#334155" stroke-width="6" />
+  <!-- Admin emerald bar -->
+  <path d="M128 192h256l-20-62a16 16 0 0 0-15-11H163a16 16 0 0 0-15 11l-20 62Z" fill="#10b981" />
+  <path d="M128 192a32 32 0 0 0 64 0 32 32 0 0 0 64 0 32 32 0 0 0 64 0 32 32 0 0 0 64 0" fill="#34d399" />
+  <!-- Monogram -->
+  <text
+    x="256"
+    y="354"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+    font-size="148"
+    font-weight="800"
+    letter-spacing="-6"
+    fill="#ffffff"
+  >JA</text>
+  <rect x="176" y="384" width="160" height="12" rx="6" fill="#f59e0b" />
+</svg>
